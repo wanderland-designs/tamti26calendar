@@ -2,6 +2,7 @@
   "tamti": {
     "known_courses": [
       "Advanced fibre and yarn technology",
+      "Advanced textile structures",
       "Creative design processes",
       "Ethics in the textile value chain",
       "Operations Support",
@@ -10,6 +11,8 @@
       "Textile Product Development",
       "Textile product design, construction and joining"
     ],
-    "new_course_alerts": {}
+    "new_course_alerts": {
+      "Advanced textile structures": "2026-11-30"
+    }
   }
 }
